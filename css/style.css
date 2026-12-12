@@ -341,3 +341,9 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--g
 .btn-gold { background: linear-gradient(135deg, #3579BF, #1F4F8C); color: #fff; }
 .dial input:checked + span { color: #fff; }
 .zone:hover text, .zone:focus-visible text, .zone.active text { fill: #fff; }
+.article h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 22px; }
+.article h2 { font-size: 1.5rem; margin-top: 34px; }
+.article p { margin-bottom: 14px; }
+.article ul { padding-left: 22px; }
+.article li { margin-bottom: 6px; }
+.article-cta { margin-top: 30px; }

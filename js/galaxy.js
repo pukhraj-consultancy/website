@@ -22,28 +22,28 @@
     }));
 
     // three spiral arms
-    const count = w < 700 ? 900 : 2000;
+    const count = w < 700 ? 1200 : 3200;
     arms = Array.from({ length: count }, (_, i) => {
       const t = Math.pow(Math.random(), .8);
       return {
-        radius: t, angle: (i % 3) * 2.094 + t * 5.2 + rnd(-.35, .35) * (1.2 - t),
-        size: rnd(.4, 1.7), alpha: rnd(.25, .85) * (1.05 - t * .7),
+        radius: t, angle: (i % 3) * 2.094 + t * 5.2 + rnd(-.28, .28) * (1.2 - t),
+        size: rnd(.9, 2.6), alpha: rnd(.55, 1) * (1.1 - t * .55),
         tint: t < .18 ? "#ffffff" : TINTS[1 + Math.floor(rnd(0, 3))]
       };
     });
   }
 
   function galaxy(time) {
-    const R = Math.max(w * .42, 300);
-    const cx = w * .76, cy = h * .36 - scrollY * .04;
+    const R = Math.max(w * .55, 340);
+    const cx = w * .64, cy = h * .42 - scrollY * .04;
     ctx.save();
     ctx.translate(cx, cy);
     ctx.rotate(-.42);
-    ctx.scale(1, .46); // tilt the disc
+    ctx.scale(1, .52); // tilt the disc
 
     const core = ctx.createRadialGradient(0, 0, 0, 0, 0, R * .6);
-    core.addColorStop(0, "rgba(235,242,255,.55)");
-    core.addColorStop(.12, "rgba(160,170,255,.28)");
+    core.addColorStop(0, "rgba(235,242,255,.8)");
+    core.addColorStop(.12, "rgba(160,170,255,.42)");
     core.addColorStop(1, "rgba(60,80,200,0)");
     ctx.fillStyle = core;
     ctx.beginPath(); ctx.arc(0, 0, R * .6, 0, 6.3); ctx.fill();

@@ -214,6 +214,22 @@
       <div class="plan-card">
         <svg viewBox="0 0 400 400" class="plan-svg">
           <!-- floor plan -->
+          <defs>
+            <linearGradient id="washIndigo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D83F2" stop-opacity=".3"/><stop offset="1" stop-color="#6D83F2" stop-opacity=".05"/></linearGradient>
+            <linearGradient id="washSky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#60A5FA" stop-opacity=".3"/><stop offset="1" stop-color="#60A5FA" stop-opacity=".05"/></linearGradient>
+            <linearGradient id="washAmber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9B872" stop-opacity=".3"/><stop offset="1" stop-color="#E9B872" stop-opacity=".05"/></linearGradient>
+            <linearGradient id="washRose" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8A0BF" stop-opacity=".3"/><stop offset="1" stop-color="#E8A0BF" stop-opacity=".05"/></linearGradient>
+            <linearGradient id="washTeal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FD1C5" stop-opacity=".3"/><stop offset="1" stop-color="#4FD1C5" stop-opacity=".05"/></linearGradient>
+            <linearGradient id="washViolet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity=".3"/><stop offset="1" stop-color="#A78BFA" stop-opacity=".05"/></linearGradient>
+          </defs>
+          <g class="room-fills">
+            <path class="r-living" d="M60 60H200V170H60Z"/>
+            <path class="r-pooja" d="M200 60H270V150H200Z"/>
+            <path class="r-study" d="M270 60H340V150H270Z"/>
+            <path class="r-bedroom" d="M200 150H340V250H200Z"/>
+            <path class="r-kitchen" d="M60 170H130V340H60Z"/>
+            <path class="r-entrance" d="M130 170H200V250H340V340H130Z"/>
+          </g>
           <g class="plan-lines">
             <rect x="60" y="60" width="280" height="280" rx="4"/>
             <line x1="60" y1="170" x2="200" y2="170"/>
@@ -228,7 +244,7 @@
             <text x="130" y="118">Living</text>
             <text x="235" y="108">Pooja</text>
             <text x="305" y="108">Study</text>
-            <text x="270" y="205">Bedroom</text>
+            <text x="302" y="203">Bedroom</text>
             <text x="95" y="258">Kitchen</text>
             <text x="235" y="300">Entrance</text>
           </g>

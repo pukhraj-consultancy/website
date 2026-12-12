@@ -117,3 +117,32 @@ input::placeholder { color: #7F92B8; }
 @media (max-width: 1060px) { .main-nav { background: #08102B; } }
 @media (max-width: 880px) { .plan-card::before, .plan-card::after { display: none; } }
 @media (max-width: 640px) { .mobile-bar { background: rgba(5, 10, 28, .95); border-color: var(--line); } }
+
+/* ---------- Floor plan: soft jewel washes with champagne linework ---------- */
+.room-fills path { stroke: none; }
+.r-living { fill: url(#washTeal); }
+.r-pooja { fill: url(#washViolet); }
+.r-study { fill: url(#washSky); }
+.r-bedroom { fill: url(#washRose); }
+.r-kitchen { fill: url(#washAmber); }
+.r-entrance { fill: url(#washIndigo); }
+.plan-lines { stroke: #E6D3A8; stroke-width: 1.4; opacity: .75; }
+.plan-lines .door { stroke: #E6D3A8; }
+.grid-overlay line { stroke: #E6D3A8; stroke-width: .6; stroke-dasharray: 1 7; opacity: .5; }
+.plan-labels text { fill: #F4EEDF; font: 500 11px var(--serif); letter-spacing: .16em; }
+.compass-overlay { width: 30%; left: 35%; top: 35%; opacity: 1; animation: none; filter: drop-shadow(0 0 10px rgba(230, 211, 168, .45)); }
+.plan-card:hover .compass-overlay { opacity: 1; }
+.c-ring { stroke: #E6D3A8; stroke-width: 1.2; }
+.c-ticks line { stroke: #E6D3A8; stroke-width: .8; opacity: .7; }
+.c-needle-ns, .c-needle-ew { fill: rgba(230, 211, 168, .16); stroke: #E6D3A8; stroke-width: 1; }
+.c-north { fill: #E6D3A8; stroke: none; }
+.c-hub { fill: #FFF8E8; }
+.c-letter { fill: #E6D3A8; font-size: 17px; }
+/* ---------- Phones ---------- */
+@media (max-width: 640px) {
+  #cosmos { opacity: .55; }
+  .footer-grid > div > a:not(.logo), .contact-list a { display: flex; align-items: center; min-height: 44px; }
+  .lead { font-size: 1.05rem; margin: 18px 0 24px; }
+  .plan-card { padding: 14px; }
+  .plan-labels text { font-size: 12px; letter-spacing: .1em; }
+}

@@ -1,0 +1,119 @@
+/* ===== Brahmand (cosmic) theme. Remove this file's <link> to go back to the light theme. ===== */
+:root {
+  --indigo: #14294A;
+  --ivory: #050A1C;
+  --text: #D6E1F5;
+  --heading: #F3F7FF;
+  --accent: #7FB6FF;
+  --violet: #9D8CFF;
+  --glass: rgba(16, 28, 62, .62);
+  --line: rgba(140, 180, 255, .2);
+  --error: #FF9C95;
+  --success: #5FD3A2;
+  color-scheme: dark;
+}
+
+html { background: #050A1C; }
+body { background: transparent; }
+
+/* nebula clouds behind the stars */
+body::before { content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
+  background:
+    radial-gradient(60vw 45vh at 82% 12%, rgba(105, 82, 220, .34), transparent 70%),
+    radial-gradient(55vw 50vh at 8% 45%, rgba(30, 110, 210, .28), transparent 70%),
+    radial-gradient(50vw 45vh at 70% 88%, rgba(40, 170, 200, .18), transparent 70%),
+    linear-gradient(180deg, #050A1C, #08102B 50%, #050A1C); }
+#cosmos { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+h1, h2, h3, h4, legend,
+.section-indigo h2, .section-indigo h3 { color: var(--heading); }
+h1, h2 { text-shadow: 0 0 34px rgba(127, 182, 255, .28); }
+h1 em { background: linear-gradient(90deg, #8FD0FF, #B7A6FF); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+.eyebrow, .section-indigo .eyebrow { color: var(--accent); }
+
+/* sections let the sky show through */
+.section-sand { background: rgba(20, 36, 82, .28); border-block: 1px solid var(--line); }
+.section-indigo { background: rgba(10, 18, 46, .6); border-block: 1px solid var(--line); }
+.hero { background: none; }
+.mandala-bg { display: none; }
+
+.site-header { background: rgba(5, 10, 28, .72); }
+.site-header.scrolled { border-color: var(--line); box-shadow: 0 8px 30px rgba(0, 0, 0, .45); }
+.logo-word { color: var(--heading); }
+.logo-sub { color: var(--accent); }
+.logo-mark { filter: drop-shadow(0 0 10px rgba(127, 182, 255, .7)); border-radius: 50%; }
+.menu-toggle span { background: var(--heading); }
+
+/* glass cards */
+.step, .service-card, .service-card.featured, .why-card, .snapshot-form, .contact-form, .faq details,
+.zone-info, .map-card, .team-card, .package-band, .plan-card {
+  background: var(--glass); border-color: var(--line); backdrop-filter: blur(12px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .05); }
+.step, .snapshot-form, .contact-form, .faq details, .map-card, .team-card, .plan-card { border: 1px solid var(--line); }
+.why-card { border-top: 3px solid var(--violet); }
+.service-card.featured { border: 1px solid var(--accent); box-shadow: 0 0 36px rgba(127, 182, 255, .28); }
+.service-card:hover { border-color: var(--accent); box-shadow: 0 0 40px rgba(127, 182, 255, .3); }
+.zone-info { border-left: 4px solid var(--accent); }
+.step-num { color: rgba(127, 182, 255, .2); }
+.why-num, .price, .team-role, .about-badge span { color: var(--accent); }
+.price span, .package-price, .zone-dir, .faq summary { color: var(--heading); }
+.step-icon, .svc-icon { background: linear-gradient(135deg, rgba(127, 182, 255, .26), rgba(157, 140, 255, .22)); box-shadow: 0 0 22px rgba(127, 182, 255, .25); }
+.step-icon svg, .svc-icon svg, .contact-list svg { stroke: #CFE4FF; }
+.contact-list svg, .privacy-box, .upsell { background: rgba(127, 182, 255, .12); }
+.checklist li::before, .faq summary::after { color: var(--accent); }
+
+.tag { background: linear-gradient(90deg, #3579BF, #6A5AE0); color: #fff; }
+.btn-gold { background: linear-gradient(135deg, #2F7FD0, #5B4BD6); box-shadow: 0 0 26px rgba(100, 130, 255, .45); }
+.btn-gold:hover { box-shadow: 0 0 38px rgba(127, 160, 255, .7); }
+.btn-outline { border-color: rgba(190, 215, 255, .55); color: var(--heading); }
+.btn-outline:hover { background: rgba(127, 182, 255, .18); color: #fff; }
+.btn-text { color: var(--heading); }
+.btn-indigo { background: #EAF2FF; color: #0B1738; }
+.hero-note, .opt, .hint, .dropzone span, .progress-labels { color: #9DB0D3; }
+.progress-labels .active { color: #fff; }
+.progress, .side-list li { border-color: var(--line); }
+.progress { background: rgba(255, 255, 255, .1); }
+.form-step a { color: var(--accent); }
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="number"], select, textarea,
+.chip span, .dial label span { background: rgba(5, 12, 34, .75); color: #EAF2FF; border-color: rgba(140, 180, 255, .32); }
+select option { background: #0B1431; }
+input::placeholder { color: #7F92B8; }
+.check input { accent-color: #5B8CFF; }
+.chip input:checked + span, .dial input:checked + span { background: linear-gradient(135deg, #2F7FD0, #5B4BD6); border-color: #BBD6FF; color: #fff; }
+.dial { background: radial-gradient(circle, rgba(127, 182, 255, .05) 45%, rgba(127, 182, 255, .2)); border-color: var(--accent); }
+.dropzone { background: rgba(127, 182, 255, .07); border-color: var(--accent); }
+.dropzone:hover, .dropzone.drag { background: rgba(127, 182, 255, .18); }
+.dropzone svg { stroke: var(--accent); }
+
+/* hero plan as a star chart */
+.plan-card { overflow: visible; }
+.plan-card::before, .plan-card::after { content: ""; position: absolute; inset: -34px; border: 1px solid var(--line); border-radius: 50%; pointer-events: none; animation: spin 40s linear infinite; }
+.plan-card::after { inset: -10px -62px; border-style: dashed; animation: spin 70s linear infinite reverse; }
+.plan-lines { stroke: #BBD6FF; }
+.plan-labels text, .c-letter { fill: #CFE0FF; }
+.plan-badge { border: 1px solid var(--line); }
+.compass-overlay { opacity: .65; filter: drop-shadow(0 0 8px rgba(127, 182, 255, .8)); }
+.c-hub { fill: #fff; }
+
+/* zone wheel and map */
+.zone path, .zone:nth-of-type(even) path { fill: rgba(20, 40, 92, .7); stroke: var(--accent); }
+.zone:nth-of-type(even) path { fill: rgba(48, 58, 130, .65); }
+.zone:hover path, .zone:focus-visible path, .zone.active path { fill: #4B6FE0; }
+.zone text { fill: #EAF2FF; }
+.zone-wheel { filter: drop-shadow(0 0 30px rgba(127, 160, 255, .35)); }
+.wheel-centre { fill: #070D26; stroke: var(--accent); }
+.ni-shape { fill: rgba(127, 182, 255, .1); stroke: var(--accent); }
+.town text { fill: #EAF2FF; }
+.town.main circle { fill: #fff; filter: drop-shadow(0 0 8px #7FB6FF); }
+.b0 { background: #fff; box-shadow: 0 0 10px #7FB6FF; }
+
+.photo-frame { border-color: var(--accent); box-shadow: 0 0 50px rgba(127, 160, 255, .3); }
+.team-grid:not(:has(.team-card)) { border-color: var(--line); }
+.trust-strip { background: rgba(16, 30, 70, .75); border-block: 1px solid var(--line); }
+.cta-band { background: radial-gradient(ellipse at 50% 0%, rgba(110, 90, 230, .45), rgba(8, 14, 38, .7) 70%); border-top: 1px solid var(--line); }
+.site-footer { background: rgba(3, 7, 20, .85); border-top: 1px solid var(--line); }
+
+@media (max-width: 1060px) { .main-nav { background: #08102B; } }
+@media (max-width: 880px) { .plan-card::before, .plan-card::after { display: none; } }
+@media (max-width: 640px) { .mobile-bar { background: rgba(5, 10, 28, .95); border-color: var(--line); } }

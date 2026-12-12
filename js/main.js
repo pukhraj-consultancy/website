@@ -265,7 +265,7 @@ $("#useLocation").addEventListener("click", () => {
 
 /* Sending */
 async function send(endpoint, data) {
-  if (location.protocol === "file:") return false; // opened as a file: no server to receive it
+  if (location.protocol === "file:" || location.hostname.endsWith(".github.io")) return false; // no backend to receive it
   const res = await fetch(endpoint, { method: "POST", body: data });
   if (!res.ok) {
     const body = await res.json().catch(() => ({}));
@@ -289,7 +289,7 @@ form.addEventListener("submit", async e => {
     const success = $("#formSuccess");
     if (!sent) {
       $("h3", success).textContent = "Preview only — nothing was sent.";
-      $("h3 + p", success).textContent = "Start the website with the server (Start website.bat) to save submissions.";
+      $("h3 + p", success).textContent = "Online forms are not active on this preview yet, so your details and files stayed on your device.";
     } else {
       try { sessionStorage.removeItem(DRAFT); } catch { /* storage unavailable */ }
     }

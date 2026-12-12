@@ -130,7 +130,7 @@ input::placeholder { color: #7F92B8; }
 .plan-lines .door { stroke: #E6D3A8; }
 .grid-overlay line { stroke: #E6D3A8; stroke-width: .6; stroke-dasharray: 1 7; opacity: .5; }
 .plan-labels text { fill: #F4EEDF; font: 500 11px var(--serif); letter-spacing: .16em; }
-.compass-overlay { width: 30%; left: 35%; top: 35%; opacity: 1; animation: none; filter: drop-shadow(0 0 10px rgba(230, 211, 168, .45)); }
+.compass-overlay { width: 26%; left: 37%; top: 37%; opacity: 1; animation: none; filter: drop-shadow(0 0 10px rgba(230, 211, 168, .45)); }
 .plan-card:hover .compass-overlay { opacity: 1; }
 .c-ring { stroke: #E6D3A8; stroke-width: 1.2; }
 .c-ticks line { stroke: #E6D3A8; stroke-width: .8; opacity: .7; }
